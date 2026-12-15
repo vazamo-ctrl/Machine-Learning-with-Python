@@ -1,2 +1,3 @@
-# Machine-Learning-with-Python
-Python codes for common Machine Learning Algorithms
+
+Machine-Learning-with-Python
+Python Implementations of Common Machine Learning Algorithms
